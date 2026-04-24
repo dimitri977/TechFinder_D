@@ -1,0 +1,50 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'tailwindcss';
+
+.welcome-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffffff 0%, #f8d7da 45%, #d1b8a7 100%);
+    color: #2c2c2c;
+}
+
+.navbar-custom {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(220, 53, 69, 0.15);
+}
+
+.hero-card {
+    background: rgba(255,255,255,0.96);
+    border: 1px solid rgba(220, 53, 69, 0.2);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.08);
+}
+
+.footer-custom {
+    background: rgba(220, 53, 69, 0.08);
+    border-top: 1px solid rgba(220, 53, 69, 0.18);
+}
+
+.text-danger-soft {
+    color: #b02a37;
+}
+
+.btn-danger-soft {
+    background-color: #dd5a5f;
+    border-color: #dd5a5f;
+    color: #fff;
+}
+
+.btn-danger-soft:hover {
+    background-color: #c43d44;
+    border-color: #c43d44;
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
